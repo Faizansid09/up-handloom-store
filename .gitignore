@@ -1,0 +1,19 @@
+# Node modules (dependencies – too heavy for GitHub)
+node_modules/
+
+# Zip files (Lambda deployment packages)
+*.zip
+
+# Environment variables (secrets – never share)
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE folders
+.vscode/
+.idea/
