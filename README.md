@@ -30,32 +30,18 @@ A fully functional, serverless e‑commerce platform for authentic handloom sare
 
 \---
 
-
-
-\## 🏗️ Architecture
-
-
+## 🏗️ Architecture
 
 | Component              | Service Used                     |
-
 |------------------------|----------------------------------|
-
-| \*\*Frontend Hosting\*\*   | Amazon S3 + CloudFront (HTTPS)   |
-
-| \*\*Backend APIs\*\*       | Amazon API Gateway (REST)        |
-
-| \*\*Compute\*\*            | AWS Lambda (Node.js 20.x)        |
-
-| \*\*Database\*\*           | Amazon DynamoDB (NoSQL)          |
-
-| \*\*Email Notifications\*\*| Amazon SES                       |
-
-| \*\*Payment Gateway\*\*    | Razorpay                         |
-
-| \*\*Notifications\*\*      | Telegram Bot API                 |
-
-
-
+| **Frontend Hosting**   | Amazon S3 + CloudFront (HTTPS)   |
+| **Backend APIs**       | Amazon API Gateway (REST)        |
+| **Compute (Logic)**    | AWS Lambda (Node.js 20.x)        |
+| **Database**           | Amazon DynamoDB (NoSQL)          |
+| **Email Notifications**| Amazon SES                       |
+| **Payment Gateway**    | Razorpay                         |
+| **Notifications**      | Telegram Bot API                 |
+| **Permissions & Roles**| AWS IAM (Identity & Access Mgmt) |
 \---
 
 
@@ -102,7 +88,7 @@ A fully functional, serverless e‑commerce platform for authentic handloom sare
 
 \---
 \-
-Author or Owner Details are just for Example--
+-----AUTHOR OR OWNER DETAILS ARE JUST EXAMPLES-----
 
 
 
